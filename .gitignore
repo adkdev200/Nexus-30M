@@ -10,6 +10,7 @@ myenv/
 
 # Training data and generated checkpoints
 nexus_work/
+nexus_hub/
 data/raw/*
 data/sft/*
 !data/raw/.gitkeep

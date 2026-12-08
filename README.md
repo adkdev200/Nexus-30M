@@ -1,6 +1,8 @@
 # Nexus
 
-Nexus is a small cybersecurity language model trained from scratch with PyTorch. The model, data preparation, training, and chat code are kept in separate files. No trained checkpoint is included.
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-yellow)](https://huggingface.co/adkdev200/Nexus-30M)
+
+Nexus is a small cybersecurity language model trained from scratch with PyTorch. Model architecture, data preparation, training, and chat are kept in separate files. The trained 30.16M-parameter checkpoint and tokenizer are hosted on [Hugging Face](https://huggingface.co/adkdev200/Nexus-30M); model weights are not stored in this GitHub repository.
 
 ## Files
 
@@ -77,6 +79,15 @@ Resume pretraining with:
 
 ~~~bash
 python nexus.py pretrain --resume --pretrain_minutes 90
+~~~
+
+## Use the published model
+
+Download the checkpoint and tokenizer from Hugging Face:
+
+~~~bash
+hf download adkdev200/Nexus-30M --local-dir nexus_hub
+python inference.py --checkpoint nexus_hub/nexus.pt --prompt "How can I reduce phishing risk?"
 ~~~
 
 ## Chat
