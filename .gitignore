@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+myenv/
+
+# Training data and generated checkpoints
+nexus_work/
+data/raw/*
+data/sft/*
+!data/raw/.gitkeep
+!data/sft/.gitkeep
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
